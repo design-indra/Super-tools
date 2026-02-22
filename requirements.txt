@@ -1,0 +1,9 @@
+flask
+gunicorn
+qrcode
+pillow
+gTTS
+PyPDF2
+yt-dlp
+rembg
+onnxruntime
